@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Almacén App - Industrias Fagor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>Almacén Industrias Fagor</header>
+
+  <nav>
+    <button class="tab-btn active" data-tab="tool">Herramientas</button>
+    <button class="tab-btn" data-tab="supply">Insumos</button>
+    <button class="tab-btn" data-tab="ppe">EPP</button>
+    <button class="tab-btn" data-tab="stationery">Papelería</button>
+    <button class="tab-btn" id="loginToggle">Login</button>
+    <button class="tab-btn" id="loginCloseToggle">Cerrar</button>
+  </nav>
+
+  <main>
+    <div id="content"></div>
+  </main>
+
+  <button class="floating-button" id="requestAuth">+</button>
+
+  <!-- Modal de Solicitud de Autorización -->
+  <div class="modal" id="authModal">
+    <div class="modal-content">
+      <button class="close-btn" id="closeModal">×</button>
+      <h2>Solicitar Autorización</h2>
+      <input type="text" id="name" placeholder="Nombres" required>
+       <input type="text" id="lastName" placeholder="Apellidos" required>
+       <input type="password" id="password" placeholder="Contraseña" required>
+      <input type="number" id="documentId" placeholder="Documento de Identidad" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="text" id="role" placeholder="Cargo" required>
+      <textarea id="reason" placeholder="Motivo de la solicitud" rows="4" required></textarea>
+      <button id="submitRequest">Enviar Solicitud</button>
+    </div>
+  </div>
+
+  <!-- Modal Login -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <button class="close-btn" id="closeLogin">×</button>
+      <h2>Login</h2>
+      <input type="text" id="docId" placeholder="Documento" required>
+      <input type="password" id="passLogin" placeholder="Contraseña" required>
+      <button id="loginBtn">Ingresar</button>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
